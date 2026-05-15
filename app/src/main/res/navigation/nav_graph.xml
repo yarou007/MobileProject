@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/noteListFragment">
+
+    <fragment
+        android:id="@+id/noteListFragment"
+        android:name="com.example.app2.NoteListFragment"
+        android:label="Liste des notes">
+
+        <action
+            android:id="@+id/action_list_to_detail"
+            app:destination="@id/noteDetailFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/noteDetailFragment"
+        android:name="com.example.app2.NoteDetailFragment"
+        android:label="Détail de la note">
+
+        <argument
+            android:name="titre"
+            app:argType="string" />
+
+        <argument
+            android:name="contenu"
+            app:argType="string" />
+    </fragment>
+
+</navigation>
